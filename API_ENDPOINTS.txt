@@ -1,0 +1,13 @@
+API ADDRESSES
+
+Health:
+http://YOUR_SERVER_IP:3000/health
+
+Metrics:
+http://YOUR_SERVER_IP:3000/metrics
+
+Create Task:
+POST http://YOUR_SERVER_IP:3000/task/create
+
+Example:
+http://52.42.24.9:3000/health
